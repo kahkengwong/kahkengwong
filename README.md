@@ -25,6 +25,7 @@ Associate Professor, Department of Immunology, School of Medical Sciences, Unive
 - [CEP-IP_maths_notes](https://github.com/kahkengwong/CEP-IP_maths_notes): the mathematics behind CEP-IP, with handwritten notes and R scripts.
 - [Maths_practice_2024-2026](https://github.com/kahkengwong/Maths_practice_2024-2026): handwritten algebra, calculus and statistics practice.
 - [Coding_practice_2024-2025](https://github.com/kahkengwong/Coding_practice_2024-2025): handwritten Python, LeetCode and a single-layer attention-only transformer in numpy.
+- [QuPath_TRPM4_IHC](https://github.com/kahkengwong/QuPath_TRPM4_IHC): QuPath 0.7.1 positive cell detection on the TRPM4 immunohistochemistry images of my *PLOS One* (2020) paper, with positive and negative controls, compared with my published manual scores.
 
 **Languages:** R, Python, and Bash.<br>
 **Environments:** Linux (Fedora 44 and WSL2).<br>
