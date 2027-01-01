@@ -26,6 +26,7 @@ Associate Professor, Department of Immunology, School of Medical Sciences, Unive
 - [Maths_practice_2024-2026](https://github.com/kahkengwong/Maths_practice_2024-2026): handwritten algebra, calculus and statistics practice.
 - [Coding_practice_2024-2025](https://github.com/kahkengwong/Coding_practice_2024-2025): handwritten Python, LeetCode and a single-layer attention-only transformer in numpy.
 - [QuPath_TRPM4_IHC](https://github.com/kahkengwong/QuPath_TRPM4_IHC): QuPath 0.7.1 positive cell detection on my published TRPM4 immunohistochemistry images of breast cancer (with positive and negative controls) compared with my manual scores.
+- [PyTorch_iPSC_MN_ALS](https://github.com/kahkengwong/PyTorch_iPSC_MN_ALS): PyTorch 2.16.0 ResNet18 fine-tuning compared with handcrafted features on public fluorescence images of iPSC-derived motor neurons from VCP-mutant ALS and healthy donors (tested on held-out donors with positive, negative, and planted controls). 
 
 **Languages:** R, Python, and Bash.<br>
 **Environments:** Linux (Fedora 44 and WSL2).<br>
