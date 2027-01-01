@@ -25,7 +25,7 @@ Associate Professor, Department of Immunology, School of Medical Sciences, Unive
 - [CEP-IP_maths_notes](https://github.com/kahkengwong/CEP-IP_maths_notes): the mathematics behind CEP-IP, with handwritten notes and R scripts.
 - [Maths_practice_2024-2026](https://github.com/kahkengwong/Maths_practice_2024-2026): handwritten algebra, calculus and statistics practice.
 - [Coding_practice_2024-2025](https://github.com/kahkengwong/Coding_practice_2024-2025): handwritten Python, LeetCode and a single-layer attention-only transformer in numpy.
-- [QuPath_TRPM4_IHC](https://github.com/kahkengwong/QuPath_TRPM4_IHC): QuPath 0.7.1 positive cell detection on my published TRPM4 immunohistochemistry images of breast cancer (with positive and negative controls) compared with my manual scores.
+- [QuPath_TRPM4_IHC](https://github.com/kahkengwong/QuPath_TRPM4_IHC): QuPath 0.7.1 positive cell detection on my published TRPM4 IHC images of breast cancer compared with my manual scores.
 - [PyTorch_iPSC_MN_ALS](https://github.com/kahkengwong/PyTorch_iPSC_MN_ALS): PyTorch 2.16.0 ResNet18 fine-tuning compared with handcrafted features on public fluorescence images of iPSC-derived motor neurons from VCP-mutant ALS and healthy donors.
 
 **Languages:** R, Python, and Bash.<br>
